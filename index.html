@@ -241,8 +241,7 @@
     "EMAIL;TYPE=INTERNET:Abdullah.Bagazy@moenergy.gov.sa",
     "URL:https://www.linkedin.com/in/abdullah-bagazy-pmp",
     "END:VCARD"
-  ].join("
-");
+  ].join("\r\n");
 
   document.getElementById("saveBtn").addEventListener("click", function () {
     var blob = new Blob([VCARD], { type: "text/vcard;charset=utf-8" });
